@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AzureMailer 1.0.0\n"
+"Report-Msgid-Bugs-To: https://bgng.co.jp/\n"
+"POT-Creation-Date: 2026-04-05 00:00:00+0000\n"
+"PO-Revision-Date: 2026-04-05 00:00:00+0000\n"
+"Last-Translator: Beginning Inc. <info@bgng.co.jp>\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Send WordPress emails via Azure Communication Services (ACS). Replaces wp_mail() with ACS REST API."
+msgstr "Azure Communication Services (ACS) 経由でWordPressのメールを送信します。wp_mail() をACS REST APIで置き換えます。"
+
+msgid "AzureMailer"
+msgstr "AzureMailer"
+
+msgid "Azure Communication Services Settings"
+msgstr "Azure Communication Services 設定"
+
+msgid "Enter your Azure Communication Services credentials. You can find these in the Azure Portal under your Communication Services resource → Keys."
+msgstr "Azure Communication Servicesの認証情報を入力してください。Azure PortalのCommunication Servicesリソース → キー から確認できます。"
+
+msgid "Connection String"
+msgstr "接続文字列"
+
+msgid "Sender Email Address"
+msgstr "送信元メールアドレス"
+
+msgid "Invalid connection string format. It should contain \"endpoint=...\" and \"accesskey=...\"."
+msgstr "接続文字列の形式が不正です。「endpoint=...」と「accesskey=...」を含む必要があります。"
+
+msgid "Format: endpoint=https://xxx.communication.azure.com/;accesskey=xxx"
+msgstr "形式: endpoint=https://xxx.communication.azure.com/;accesskey=xxx"
+
+msgid "The \"From\" address registered in your ACS Email Domain."
+msgstr "ACSのメールドメインに登録された送信元アドレスです。"
+
+msgid "Send Test Email"
+msgstr "テストメール送信"
+
+msgid "[AzureMailer] Test Email"
+msgstr "[AzureMailer] テストメール"
+
+msgid "This is a test email sent via Azure Communication Services."
+msgstr "これはAzure Communication Services経由で送信されたテストメールです。"
+
+msgid "Test email sent successfully!"
+msgstr "テストメールを送信しました。"
+
+msgid "Failed to send test email. Check the error log for details."
+msgstr "テストメールの送信に失敗しました。エラーログを確認してください。"
+
+msgid "Recipient"
+msgstr "送信先"
+
+msgid "Settings"
+msgstr "設定"
